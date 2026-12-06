@@ -157,6 +157,7 @@ AI-Voice-Agent-Divyasree-WOW/
 
 * Quick project information
 * Personalized conversations
+* Easy to Handling more calls
 * Professional assistance
 * Easy callback scheduling
 
