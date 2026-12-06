@@ -19,7 +19,6 @@ The objective of this AI Voice Agent is to:
 * Build rapport with prospective customers.
 * Qualify leads using business-defined criteria.
 * Answer frequently asked questions.
-* Schedule callbacks with Property Experts.
 * Reduce manual lead qualification efforts.
 * Improve customer engagement and sales productivity.
 
